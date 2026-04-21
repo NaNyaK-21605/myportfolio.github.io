@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --color-brand-bg: #050505;
+  --color-wood-dark: #3d2b1f;
+  --color-wood-light: #4a3728;
+  --color-panel-border: #2c1e14;
+}
+
+@utility perspective-1200 {
+  perspective: 1200px;
+}
+
+@utility wood-texture {
+  background: linear-gradient(90deg, var(--color-wood-dark) 0%, var(--color-wood-light) 50%, var(--color-wood-dark) 100%);
+}
+
+@utility panel-inset {
+  box-shadow: inset 4px 4px 8px rgba(0,0,0,0.5), inset -2px -2px 4px rgba(255,255,255,0.05);
+}
+
+@utility glow-effect {
+  background: radial-gradient(circle at center, rgba(255,255,255,0.15) 0%, transparent 70%);
+}
